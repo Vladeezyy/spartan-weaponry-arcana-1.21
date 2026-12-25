@@ -2,19 +2,19 @@
 
 <img src="docs/images/logo.png" width="320" alt="Spartan Weaponry: Arcana logo">
 
-# Spartan Weaponry: Arcana — NeoForge & Fabric 26.3
+# Spartan Weaponry: Arcana — NeoForge & Fabric 26.4
 
 **Magic metals for the Spartan arsenal**
 
-[![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-3c8527)](https://www.minecraft.net)
-[![NeoForge 26.3](https://img.shields.io/badge/NeoForge-26.3.0.95%2B-e0682b)](https://neoforged.net)
-[![Fabric 0.19](https://img.shields.io/badge/Fabric-0.19.5%2B-dbd0b4)](https://fabricmc.net)
+[![Minecraft 26.4](https://img.shields.io/badge/Minecraft-26.4-3c8527)](https://www.minecraft.net)
+[![NeoForge 26.4](https://img.shields.io/badge/NeoForge-26.4.0.34--beta%2B-e0682b)](https://neoforged.net)
+[![Fabric 0.20](https://img.shields.io/badge/Fabric-0.20.1%2B-dbd0b4)](https://fabricmc.net)
 [![Requires Spartan Weaponry](https://img.shields.io/badge/requires-Spartan%20Weaponry%203.2.1.2%2B-8a2be2)](#-installation)
 [![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
 An unofficial port of **Spartan Weaponry: Arcana** beta-1.0.3 by **ObliviousSpartan** from Minecraft 1.12.2 to
-**NeoForge and Fabric 26.3**, as an addon of our [Spartan Weaponry port](https://github.com/Vladeezyy/spartan-weaponry-1.21). This is the
-26.3 branch; 1.21.1 (with Botania) is on [`main`](../../tree/main), 1.21.11 on [`mc/1.21.11`](../../tree/mc/1.21.11), 26.1.2 on [`mc/26.1.2`](../../tree/mc/26.1.2), 26.2 on [`mc/26.2`](../../tree/mc/26.2).
+**NeoForge and Fabric 26.4**, as an addon of our [Spartan Weaponry port](https://github.com/Vladeezyy/spartan-weaponry-1.21). This is the
+26.4 branch; 1.21.1 (with Botania) is on [`main`](../../tree/main), 1.21.11 on [`mc/1.21.11`](../../tree/mc/1.21.11), 26.1.2 on [`mc/26.1.2`](../../tree/mc/26.1.2), 26.2 on [`mc/26.2`](../../tree/mc/26.2), 26.3 on [`mc/26.3`](../../tree/mc/26.3).
 
 </div>
 
@@ -62,20 +62,20 @@ their own mods.
 
 **NeoForge**
 
-- **NeoForge 26.3.0.95** or newer for Minecraft **26.3**.
-- **[Spartan Weaponry 3.2.1.2+26.3](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** or newer.
+- **NeoForge 26.4.0.34-beta** or newer for Minecraft **26.4**.
+- **[Spartan Weaponry 3.2.1.5+26.4.1](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** or newer.
 
 **Fabric**
 
-- **Fabric Loader 0.19.5** or newer for Minecraft **26.3**.
-- **[Spartan Weaponry 3.2.1.2+26.3](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** for Fabric or newer, with what it needs (Fabric API, Forge Config API Port).
+- **Fabric Loader 0.20.1** or newer for Minecraft **26.4**.
+- **[Spartan Weaponry 3.2.1.5+26.4.1](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** for Fabric or newer, with what it needs (Fabric API, Forge Config API Port).
 
 Both: required on the client and the server. Optional: **Botania** (Manasteel, Terrasteel, Elementium, the abilities
 and the lexicon), any mod adding Thaumium, Void Metal or Dawnstone ingots, **JEI** / **EMI**.
 The weapons follow Spartan Weaponry's per-type settings (`config/spartanweaponry-common.toml`: speed, damage,
 disabled types).
 
-> **Botania has no 26.3 version**, so this 26.3 build has no Botania integration: the Manasteel, Terrasteel and
+> **Botania has no 26.4 version**, so this 26.4 build has no Botania integration: the Manasteel, Terrasteel and
 > Elementium weapons exist but cannot be crafted, and Mana Repair, Terra Burst, Pixielated and the lexicon entries do
 > nothing. The Thaumium, Void Metal and Dawnstone weapons work as soon as a mod or data pack adds their ingots. With no
 > such material the creative tab is empty, as in the original. For Botania, use the 1.21.1 version.
@@ -103,21 +103,20 @@ The full list, with the reasons and what 1.21 changed, is in **[PORTLOG.md](PORT
 
 ## ✅ Tested
 
-- **Functional** (22 checks on NeoForge 26.3.0.95 and on Fabric Loader 0.19.5 with Fabric API 0.165.0, Spartan Weaponry
-  3.2.1.2+26.3): items and their looks, recipes by tag (and a data pack adding Thaumium ingots), the creative tab,
+- **Functional** (22 checks on NeoForge 26.4.1.5 beta and on Fabric Loader 0.20.1 with Fabric API 0.170.1, Spartan Weaponry
+  3.2.1.5+26.4.1): items and their looks, recipes by tag (and a data pack adding Thaumium ingots), the creative tab,
   damage, durability, enchanting table, Warped; a client swinging a Terrasteel greatsword on a dedicated server.
-- **Release jar** on a real NeoForge 26.3.0.95 server and a dedicated Fabric server; the scene on a Fabric production
-  client.
-- **Compatibility**: Sodium 0.9.3 beta, Iris 1.11.7, Lithium 0.26.2, FerriteCore 9.0.0, Jade, JEI 31. On Fabric with the Complementary shaders on; on NeoForge with the shader pack off, as Iris 1.11.7 for
-  NeoForge 26.3 crashes in its render passes with a shader pack on (with vanilla content too).
-- Not on 26.3: Botania, EMI, ModernFix (no 26.3 versions).
+- **Release jar** on a real NeoForge 26.4.1.5 beta server and a dedicated Fabric server. The dev server also starts on
+  Minecraft 26.4 (NeoForge 26.4.0.34 beta, Fabric API 0.169.4).
+- **Compatibility** runs with Sodium, Iris, Lithium, FerriteCore and Jade: on 26.3, not on 26.4 yet.
+- Not on 26.4: Botania, EMI, ModernFix (no 26.4 versions).
 
 ## ❤️ Credits
 
 - **Spartan Weaponry: Arcana** and **Spartan Weaponry** — made by **ObliviousSpartan** ·
   [source](https://github.com/ObliviousSpartan/SpartanWeaponryArcana). All the content, art and ideas are theirs.
 - **Botania** by Vazkii and contributors: the Terra Burst follows its Terra Blade.
-- **Port** to NeoForge and Fabric 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3 — [Vladeezyy](https://github.com/Vladeezyy).
+- **Port** to NeoForge and Fabric 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 and 26.4 — [Vladeezyy](https://github.com/Vladeezyy).
 - Bugs of **this port**: [issues](../../issues). Please don't report port bugs to the original author.
 
 ### License
@@ -137,8 +136,8 @@ Please download the mod only from the official pages.
 **Магические металлы для спартанского арсенала**
 
 Неофициальный порт мода **Spartan Weaponry: Arcana** beta-1.0.3 от **ObliviousSpartan** с Minecraft 1.12.2 на
-**NeoForge и Fabric 26.3** — аддон к нашему [порту Spartan Weaponry](https://github.com/Vladeezyy/spartan-weaponry-1.21). Это ветка 26.3;
-1.21.1 (с Botania) — в [`main`](../../tree/main), 1.21.11 — в [`mc/1.21.11`](../../tree/mc/1.21.11), 26.1.2 — в [`mc/26.1.2`](../../tree/mc/26.1.2), 26.2 — в [`mc/26.2`](../../tree/mc/26.2).
+**NeoForge и Fabric 26.4** — аддон к нашему [порту Spartan Weaponry](https://github.com/Vladeezyy/spartan-weaponry-1.21). Это ветка 26.4;
+1.21.1 (с Botania) — в [`main`](../../tree/main), 1.21.11 — в [`mc/1.21.11`](../../tree/mc/1.21.11), 26.1.2 — в [`mc/26.1.2`](../../tree/mc/26.1.2), 26.2 — в [`mc/26.2`](../../tree/mc/26.2), 26.3 — в [`mc/26.3`](../../tree/mc/26.3).
 
 <details>
 <summary><b>⚔️ О моде</b></summary>
@@ -175,20 +174,20 @@ Arcana добавляет все виды оружия Spartan Weaponry из м�
 
 **NeoForge**
 
-- **NeoForge 26.3.0.95** или новее для Minecraft **26.3**.
-- **[Spartan Weaponry 3.2.1.2+26.3](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** или новее.
+- **NeoForge 26.4.0.34-beta** или новее для Minecraft **26.4**.
+- **[Spartan Weaponry 3.2.1.5+26.4.1](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** или новее.
 
 **Fabric**
 
-- **Fabric Loader 0.19.5** или новее для Minecraft **26.3**.
-- **[Spartan Weaponry 3.2.1.2+26.3](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** для Fabric или новее, с тем, что ему нужно (Fabric API, Forge Config API Port).
+- **Fabric Loader 0.20.1** или новее для Minecraft **26.4**.
+- **[Spartan Weaponry 3.2.1.5+26.4.1](https://github.com/Vladeezyy/spartan-weaponry-1.21/releases)** для Fabric или новее, с тем, что ему нужно (Fabric API, Forge Config API Port).
 
 Для обоих: нужен и на клиенте, и на сервере. По желанию: **Botania** (манасталь, террасталь, элементий, способности и
 лексикон), любой мод со слитками таумиума, пустотного металла или рассветного камня, **JEI** / **EMI**.
 На оружие действуют настройки Spartan Weaponry по видам оружия (`config/spartanweaponry-common.toml`: скорость,
 урон, отключение видов).
 
-> **У Botania нет версии под 26.3**, поэтому в этой сборке нет интеграции с Botania: оружие из манастали,
+> **У Botania нет версии под 26.4**, поэтому в этой сборке нет интеграции с Botania: оружие из манастали,
 > террастали и элементия есть, но не крафтится, а починка маной, терра-вспышка, «Пикси» и статьи лексикона не
 > работают. Оружие из таумиума, пустотного металла и рассветного камня работает, как только мод или датапак добавит
 > их слитки. Без таких материалов вкладка творчества пуста, как в оригинале. Для Botania берите версию 1.21.1.
@@ -221,14 +220,13 @@ Arcana добавляет все виды оружия Spartan Weaponry из м�
 <details>
 <summary><b>✅ Проверено</b></summary>
 
-- **Функционально** (22 проверки на NeoForge 26.3.0.95 и на Fabric Loader 0.19.5 с Fabric API 0.165.0, Spartan
-  Weaponry 3.2.1.2+26.3): предметы и их вид, рецепты по тегам (и датапак со слитками таумиума), вкладка творчества,
+- **Функционально** (22 проверки на NeoForge 26.4.1.5 beta и на Fabric Loader 0.20.1 с Fabric API 0.170.1, Spartan
+  Weaponry 3.2.1.5+26.4.1): предметы и их вид, рецепты по тегам (и датапак со слитками таумиума), вкладка творчества,
   урон, прочность, стол зачарований, «Искажённое»; клиент с двуручным мечом из террастали на выделенном сервере.
-- **Release jar** на настоящем сервере NeoForge 26.3.0.95 и на выделенном сервере Fabric; сцена на production-клиенте
-  Fabric.
-- **Совместимость**: Sodium 0.9.3 beta, Iris 1.11.7, Lithium 0.26.2, FerriteCore 9.0.0, Jade, JEI 31. На Fabric — с шейдерами Complementary; на NeoForge — без шейдерпака: Iris 1.11.7 для NeoForge 26.3 падает в
-  своих проходах рендера с включённым шейдерпаком (и на ванильном контенте).
-- Нет под 26.3: Botania, EMI, ModernFix.
+- **Release jar** на настоящем сервере NeoForge 26.4.1.5 beta и на выделенном сервере Fabric. Dev-сервер запускается и на
+  Minecraft 26.4 (NeoForge 26.4.0.34 beta, Fabric API 0.169.4).
+- **Совместимость** с Sodium, Iris, Lithium, FerriteCore и Jade: прогоны были на 26.3, на 26.4 пока нет.
+- Нет под 26.4: Botania, EMI, ModernFix.
 
 </details>
 
@@ -238,7 +236,7 @@ Arcana добавляет все виды оружия Spartan Weaponry из м�
 - **Spartan Weaponry: Arcana** и **Spartan Weaponry** — автор **ObliviousSpartan** ·
   [исходники](https://github.com/ObliviousSpartan/SpartanWeaponryArcana). Всё содержимое, графика и идеи — их.
 - **Botania** — Vazkii и участники: терра-вспышка повторяет Терра-клинок.
-- **Порт** на NeoForge и Fabric 1.21.1, 1.21.11, 26.1.2, 26.2 и 26.3 — [Vladeezyy](https://github.com/Vladeezyy).
+- **Порт** на NeoForge и Fabric 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 и 26.4 — [Vladeezyy](https://github.com/Vladeezyy).
 - Баги **этого порта**: [issues](../../issues). Пожалуйста, не пишите о багах порта автору оригинала.
 
 Как и оригинал, порт распространяется по **GNU GPL 3.0 или новее** ([LICENSE](LICENSE)).

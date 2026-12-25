@@ -236,8 +236,8 @@ public final class DevScene
 				{
 					// NeoForge: its own pages follow the selected tab
 				}
-				// The private selectTab(CreativeModeTab), found by its signature: its name differs on a production (intermediary) client
-				var select = java.util.Arrays.stream(CreativeModeInventoryScreen.class.getDeclaredMethods()).filter(m -> m.getReturnType() == void.class && java.util.Arrays.equals(m.getParameterTypes(), new Class<?>[] { net.minecraft.world.item.CreativeModeTab.class })).findFirst().orElseThrow(NoSuchMethodException::new);
+				// By name: 26.4 has two private methods with this signature, and selectTab only finds the tabs of the open page
+				var select = CreativeModeInventoryScreen.class.getDeclaredMethod("showTab", CreativeModeTab.class);
 				select.setAccessible(true);
 				select.invoke(screen, tab);
 			}
@@ -503,7 +503,7 @@ public final class DevScene
 		}
 
 		@Override
-		public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick)
+		public void extractRenderState(GuiGraphicsExtractor graphics)
 		{
 			graphics.fill(0, 0, width, height, 0xFF2B2B33);
 			for(int i = 0; i < stacks.size(); i++)
@@ -513,7 +513,7 @@ public final class DevScene
 				// 1.21.6+: one tooltip per frame is deferred; these are drawn at once, as vanilla's tooltip
 				List<net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent> components = new java.util.ArrayList<>();
 				lines.forEach(line -> components.add(net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent.create(line.getVisualOrderText())));
-				graphics.tooltip(font, components, i * width / stacks.size() + 4, 16, net.minecraft.client.gui.screens.inventory.tooltip.DefaultTooltipPositioner.INSTANCE, null, false);
+				graphics.tooltip(font, components, i * width / stacks.size() + 4, 16, net.minecraft.client.gui.screens.inventory.tooltip.DefaultTooltipPositioner.INSTANCE, null, 0);
 				for(Component line : lines)
 					if(line.getString().contains(ModSpartanWeaponryArcana.ID + "."))
 						Log.info("[scene] CHECK FAIL untranslated tooltip line (" + line.getString() + ")");

@@ -189,3 +189,18 @@ NeoForge 26.3.0.95, Fabric Loader 0.19.5 + Fabric API 0.165.0, Forge Config API 
   release jar on a real NeoForge 26.3.0.95 server and a dedicated Fabric server; the scene on a Fabric production
   client; compatibility runs with Sodium 0.9.3 beta, Iris 1.11.7, Lithium 0.26.2, FerriteCore 9.0.0, Jade 26.3 (Fabric with
   the Complementary shaders, NeoForge without a shader pack). No stress scene.
+
+## 26.4 (branch mc/26.4, 2026-12-25, 1.0.3.1+26.4.1)
+
+NeoForge 26.4.1.5-beta, Fabric Loader 0.20.1 + Fabric API 0.170.1, Forge Config API Port 26.4.4, Spartan Weaponry
+3.2.1.5+26.4.1, Java 25, Fabric Loom 1.19. No Botania (no 26.4 version).
+
+- **The world did not load without the materials' mods** ("Missing tag c:ingots/manasteel"): 26.4 resolves the tag of
+  `Item.Properties.repairable` while data packs load and fails if it does not exist. The mod has its own empty tags of
+  the six ingots, as Spartan Weaponry does; the recipes still need a tag with entries.
+- Dev scene: `Screen.extractRenderState` takes only the graphics; the creative tab is selected with `showTab`.
+- `tools/nettest.sh` takes the port from `NET_PORT`.
+- **Verified** (26.4.1): client scene 22/22 and a client on a dedicated server 5/5 on both loaders; screenshots as on
+  26.3; release jar with Spartan Weaponry 3.2.1.5 on a real NeoForge 26.4.1.5-beta server and a dedicated Fabric server;
+  dev server on Minecraft 26.4 (NeoForge 26.4.0.34-beta; Fabric API 0.169.4). Not run: Sodium, Iris and the other
+  compatibility mods, a Fabric production client.
