@@ -108,7 +108,7 @@ The full list, with the reasons and what 1.21 changed, is in **[PORTLOG.md](PORT
   damage, durability, enchanting table, Warped; a client swinging a Terrasteel greatsword on a dedicated server.
 - **Release jar** on a real NeoForge 26.4.1.5 beta server and a dedicated Fabric server. The dev server also starts on
   Minecraft 26.4 (NeoForge 26.4.0.34 beta, Fabric API 0.169.4).
-- **Compatibility** runs with Sodium, Iris, Lithium, FerriteCore and Jade: on 26.3, not on 26.4 yet.
+- **Compatibility** runs with Sodium, Iris, Lithium, FerriteCore and Jade: on 26.3 and 26.4.1.
 - Not on 26.4: Botania, EMI, ModernFix (no 26.4 versions).
 
 ## ❤️ Credits
@@ -225,7 +225,7 @@ Arcana добавляет все виды оружия Spartan Weaponry из м�
   урон, прочность, стол зачарований, «Искажённое»; клиент с двуручным мечом из террастали на выделенном сервере.
 - **Release jar** на настоящем сервере NeoForge 26.4.1.5 beta и на выделенном сервере Fabric. Dev-сервер запускается и на
   Minecraft 26.4 (NeoForge 26.4.0.34 beta, Fabric API 0.169.4).
-- **Совместимость** с Sodium, Iris, Lithium, FerriteCore и Jade: прогоны были на 26.3, на 26.4 пока нет.
+- **Совместимость** с Sodium, Iris, Lithium, FerriteCore и Jade: прогоны на 26.3 и 26.4.1.
 - Нет под 26.4: Botania, EMI, ModernFix.
 
 </details>

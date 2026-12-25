@@ -202,5 +202,5 @@ NeoForge 26.4.1.5-beta, Fabric Loader 0.20.1 + Fabric API 0.170.1, Forge Config 
 - `tools/nettest.sh` takes the port from `NET_PORT`.
 - **Verified** (26.4.1): client scene 22/22 and a client on a dedicated server 5/5 on both loaders; screenshots as on
   26.3; release jar with Spartan Weaponry 3.2.1.5 on a real NeoForge 26.4.1.5-beta server and a dedicated Fabric server;
-  dev server on Minecraft 26.4 (NeoForge 26.4.0.34-beta; Fabric API 0.169.4). Not run: Sodium, Iris and the other
-  compatibility mods, a Fabric production client.
+  dev server on Minecraft 26.4 (NeoForge 26.4.0.34-beta; Fabric API 0.169.4). Compatibility run (`tools/compattest.sh`:
+  Sodium, Iris, Lithium, FerriteCore, Jade) on 26.4.1: 22/22 on both loaders. Not run: a Fabric production client.
