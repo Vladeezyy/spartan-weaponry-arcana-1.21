@@ -6,6 +6,11 @@
 
 **Magic metals for the Spartan arsenal**
 
+<p align="center">
+  <a href="https://discord.gg/FPCQumm8kn"><img src="docs/discord.png" alt="Chat with us on Discord" height="56"></a>
+  <a href="https://github.com/Vladeezyy/spartan-weaponry-arcana-1.21/issues"><img src="docs/report-a-bug.png" alt="Report a bug" height="56"></a>
+</p>
+
 [![Minecraft 26.4](https://img.shields.io/badge/Minecraft-26.4-3c8527)](https://www.minecraft.net)
 [![NeoForge 26.4](https://img.shields.io/badge/NeoForge-26.4.0.34--beta%2B-e0682b)](https://neoforged.net)
 [![Fabric 0.20](https://img.shields.io/badge/Fabric-0.20.1%2B-dbd0b4)](https://fabricmc.net)
